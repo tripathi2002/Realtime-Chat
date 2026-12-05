@@ -2,7 +2,10 @@
 const express = require('express');
 const http = require('http');
 const socketIo = require('socket.io');
-const { config } = require('dotenv')
+const { config } = require('dotenv');
+
+// Load variables from .env (PORT, etc.)
+config();
 const morgan = require('morgan'); // Import morgan
 
 // Initialize express app and HTTP server
